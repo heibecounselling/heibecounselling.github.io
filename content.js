@@ -41,7 +41,7 @@ window.CONTENT.home = {
           methodTitle: '輔導手法',
           method: [ { v: '人本取向（Person-centered Approach）' }, { v: '敘事治療（Narrative Therapy）' }, { v: '接納與承諾治療（ACT）' }, { v: '情緒取向治療（Emotionally Focused Therapy, EFT）' }, { v: '藝術及表達性技巧' } ],
           expTitle: '輔導經驗',
-          exp: [ { v: '超過 250 小時臨床及督導時數' }, { v: '香港大學實習：為成年人及青少年提供情緒輔導' }, { v: '寵物哀傷支持小組' }, { v: 'MARS Veterinary Health 實習輔導員' }, { v: '機構個別輔導' }, { v: '一對一情緒輔導服務' } ],
+          exp: [ { v: '超過 250 小時臨床及督導時數' }, { v: 'HKU Counselling Unit 實習輔導員：為成年人及青少年提供情緒輔導' }, { v: '帶領寵物離世同路人小組（敘事治療、紀念儀式）' }, { v: 'MARS Veterinary Health 實習輔導員：為獸醫及護理團隊提供個別輔導' }, { v: '獸醫團隊身心健康講座及工作坊（例如 Veterinary Specialty Hospital、The Peticare Medical Group）' }, { v: '機構個別輔導' }, { v: '一對一情緒輔導服務' } ],
           more: '查看完整背景及經歷 →',
           momentsLink: '查看活動花絮 →'
         },
@@ -167,7 +167,7 @@ window.CONTENT.home = {
           methodTitle: 'Counselling approaches',
           method: [ { v: 'Person-centred Approach' }, { v: 'Narrative Therapy' }, { v: 'Acceptance and Commitment Therapy (ACT)' }, { v: 'Emotionally Focused Therapy (EFT)' }, { v: 'Art-based and expressive techniques' } ],
           expTitle: 'Counselling experience',
-          exp: [ { v: '250+ hours of supervised clinical practice' }, { v: 'HKU practicum: emotional counselling for adults and young people' }, { v: 'Pet bereavement support groups' }, { v: 'Trainee counsellor at MARS Veterinary Health' }, { v: 'Individual counselling within organisations' }, { v: 'One-to-one emotional counselling' } ],
+          exp: [ { v: '250+ hours of supervised clinical practice' }, { v: 'Trainee counsellor, HKU Counselling Unit: emotional counselling for adults and young people' }, { v: 'Leading pet loss support groups (narrative therapy, remembrance rituals)' }, { v: 'Trainee counsellor, MARS Veterinary Health: individual counselling for vets and veterinary nurses' }, { v: 'Wellbeing talks and workshops for veterinary teams (e.g. Veterinary Specialty Hospital, The Peticare Medical Group)' }, { v: 'Individual counselling within organisations' }, { v: 'One-to-one emotional counselling' } ],
           more: 'Full background and experience →',
           momentsLink: 'See event highlights →'
         },
