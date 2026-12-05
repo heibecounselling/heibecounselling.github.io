@@ -130,7 +130,7 @@ window.CONTENT.home = {
           { q: '面談和網上視像輔導，應該怎樣選擇？', a: '兩種形式同樣保密，可按你的生活節奏和需要選擇：\n· 網上視像：適合時間緊湊、需要輪班，或想在熟悉環境（例如家中）傾談的人。請預備一個安靜、不會被打擾的私人空間及穩定的網絡。\n· 面談：適合希望暫時離開日常環境、專心面對面傾談的人。\n你可以隨時轉換形式，我們會在初次聯絡時一起決定最合適的安排。' }
         ],
         contact: {
-          title: '慢慢來，我在這裡。', more: '閱讀更多', ask: '查詢', igH: '在 Instagram 找到我', igB: '分享寵物哀傷、照顧者情緒和獸醫身心健康的日常小提醒。', igCta: 'Instagram',
+          title: '慢慢來，我在這裡。', more: '閱讀更多', ask: '查詢', igH: '在 Instagram，繼續陪你', igB: '未準備好預約輔導也沒關係，可以先從這裡開始：', igList: [ { v: '可以收藏和分享的金句小卡' }, { v: '寵物哀傷和照顧者情緒的小練習' }, { v: '給獸醫同業的身心提醒' } ], igCta: '追蹤 Instagram',
           body: '輔導服務已開放登記。歡迎預約 20 分鐘免費諮詢，或以電郵查詢。',
           cta: '預約服務', mail: '電郵查詢', emailK: '電郵', blogK: '隨筆手記與衛教文章', blogV: '前往衛教資源 →',
           rows: [
@@ -255,7 +255,7 @@ window.CONTENT.home = {
           { q: 'Should I choose in-person or online counselling?', a: 'Both are equally confidential. Choose whichever fits your life and needs:\n· Online video: good if your schedule is tight, you work shifts, or you\'d rather talk somewhere familiar such as home. Please find a quiet, private space where you won\'t be interrupted, with a stable internet connection.\n· In person: good if you\'d like to step away from your everyday surroundings and talk face to face.\nYou can switch between formats at any time; we\'ll decide on the best arrangement together when we first talk.' }
         ],
         contact: {
-          title: 'Take your time. I\'m here.', more: 'Read more', ask: 'Enquire', igH: 'Find me on Instagram', igB: 'Everyday notes on pet grief, caregiver wellbeing and wellbeing in veterinary work.', igCta: 'Instagram',
+          title: 'Take your time. I\'m here.', more: 'Read more', ask: 'Enquire', igH: 'Still here for you on Instagram', igB: 'Not ready to book counselling? That\'s okay. You can start here:', igList: [ { v: 'Quote cards to save and share' }, { v: 'Small practices for pet grief and caregiver wellbeing' }, { v: 'Wellbeing reminders for veterinary professionals' } ], igCta: 'Follow on Instagram',
           body: 'Counselling is now open. Book a free 20-minute consultation, or get in touch by email.',
           cta: 'Our services', mail: 'Email me', emailK: 'Email', blogK: 'Essays & articles', blogV: 'Go to Resources →',
           rows: [
