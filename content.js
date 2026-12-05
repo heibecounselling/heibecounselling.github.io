@@ -35,7 +35,7 @@ window.CONTENT.home = {
           approachTitle: '我的取向',
           approach: [ { v: '尊重每個人的選擇，珍視人和寵物之間獨特的關係' }, { v: '不批判，以你的需要為先' }, { v: '保密原則，遵守 HKPCA 的守則規範' } ],
           qualTitle: '資歷',
-          qual: [ { v: '香港獸醫管理局註冊獸醫（DVM）' }, { v: '香港大學社會科學碩士（輔導學）' }, { v: 'The Greater Bay Psychology & Counselling Association 註冊輔導員（Registered Counsellor）' }, { v: '香港專業輔導協會（The Hong Kong Professional Counselling Association）會員及候選認證輔導員' }, { v: 'Certification in Fundamentals of Grief Counselling: Companioning Through Mourning and Restoration' }, { v: 'Certification in Grief Counselling in Art Therapy' } ],
+          qual: [ { v: '香港獸醫管理局註冊獸醫（DVM）' }, { v: '香港大學社會科學碩士（輔導學）' }, { v: '大灣區心理及輔導協會（The Greater Bay Psychology & Counselling Association）註冊輔導員' }, { v: '香港專業輔導協會（The Hong Kong Professional Counselling Association）會員及候選認證輔導員' }, { v: 'Certification in Fundamentals of Grief Counselling: Companioning Through Mourning and Restoration' }, { v: 'Certification in Grief Counselling in Art Therapy' } ],
           areaTitle: '輔導範疇',
           areas: [ { v: '寵物離世及哀傷' }, { v: '臨終及醫療決定' }, { v: '照顧者壓力' }, { v: '職場壓力與倦怠（包括獸醫業界）' }, { v: '同理疲勞' }, { v: '焦慮' }, { v: '抑鬱' }, { v: '人際及依附關係' }, { v: '人生轉變適應' }, { v: '事業與身份發展' } ],
           methodTitle: '輔導手法',
