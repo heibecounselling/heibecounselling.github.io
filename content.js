@@ -20,7 +20,7 @@ window.CONTENT.home = {
         hero: {
           eyebrow: '寵物哀傷輔導 · 獸醫業界心理支援',
           l1: '用獸醫的角度照顧動物，', l2: '用輔導的視角理解人',
-          body: '無論你正面對毛孩離世、照顧患病毛孩的疲累，還是在獸醫工作中感到身心疲憊，這裡是一個可以慢慢說、不必急著堅強的空間。',
+          body: '無論你正面對毛孩離世、照顧患病毛孩的疲累，還是在獸醫工作中感到身心疲憊，這裡是一個可以慢慢說、不必急著堅強的空間。哀傷沒有時間表，我會和你一起整理你的故事。',
           cta: '了解服務', cta2: '關於 Dr. Heibe', ig: 'Instagram',
           launch: '輔導服務已開放登記，歡迎先預約 20 分鐘免費諮詢。',
           p1: '我是寵物主人', p1d: '失去毛孩、照顧年老或患病的毛孩、面對艱難的醫療抉擇',
@@ -144,7 +144,7 @@ window.CONTENT.home = {
         hero: {
           eyebrow: 'PET BEREAVEMENT COUNSELLING · WELLBEING SUPPORT FOR VET TEAMS',
           l1: 'Caring for animals as\u00a0a\u00a0vet,', l2: 'understanding people as\u00a0a\u00a0counsellor',
-          body: 'Whether you\'re grieving a pet, worn down by caring for one who is ill, or exhausted by the demands of veterinary work, this is a space to talk at your own pace, with no rush to be strong.',
+          body: 'Whether you\'re grieving a pet, worn down by caring for one who is ill, or exhausted by the demands of veterinary work, this is a space to talk at your own pace, with no rush to be strong. Grief has no timetable, and we can make sense of your story together.',
           cta: 'Our services', cta2: 'About Dr. Heibe', ig: 'Instagram',
           launch: 'Counselling is now open. You\'re welcome to start with a free 20-minute consultation.',
           p1: 'I\'m a pet owner', p1d: 'Losing a pet, caring for an older or ill pet, or facing a hard decision',
