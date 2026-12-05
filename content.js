@@ -22,7 +22,7 @@ window.CONTENT.home = {
           l1: '用獸醫的角度照顧動物，', l2: '用輔導的視角理解人',
           body: '無論你正面對毛孩離世、照顧患病毛孩的疲累，還是在獸醫工作中感到身心疲憊，這裡是一個可以慢慢說、不必急著堅強的空間。',
           body2: '我希望為你提供一個溫暖、安全、不批判的空間，讓你按自己的步伐，探索和整理你的經歷與感受。哀傷沒有時間表，也沒有「應該」怎樣走過。無論是失去毛孩、照顧路上的疲累，還是工作中那些放不下的時刻，我都會和你一起整理你的故事，慢慢找到帶著愛繼續前行的方式。',
-          cta: '了解服務', cta2: '關於 Dr. Heibe', ig: 'Instagram',
+          cta: '了解服務', cta2: '關於 Dr. Heibe', ig: '在 Instagram 找到我', igB: '分享寵物哀傷、照顧者情緒和獸醫身心健康的日常小提醒。',
           launch: '輔導服務已開放登記，歡迎先預約 20 分鐘免費諮詢。',
           p1: '我是寵物主人', p1d: '失去毛孩、照顧年老或患病的毛孩、面對艱難的醫療抉擇',
           p2: '我是獸醫同業', p2d: '為獸醫、獸醫護士及診所團隊而設的心理支援'
@@ -147,7 +147,7 @@ window.CONTENT.home = {
           l1: 'Caring for animals as\u00a0a\u00a0vet,', l2: 'understanding people as\u00a0a\u00a0counsellor',
           body: 'Whether you\'re grieving a pet, worn down by caring for one who is ill, or exhausted by the demands of veterinary work, this is a space to talk at your own pace, with no rush to be strong.',
           body2: 'I offer a warm, safe and non-judgemental space where you can explore your experiences at your own pace. Grief has no timetable, and there\'s no "right" way through it. Whether you\'re facing the loss of a pet, the tiredness of caring, or moments at work you can\'t put down, we\'ll make sense of your story together and slowly find a way to keep going, with love.',
-          cta: 'Our services', cta2: 'About Dr. Heibe', ig: 'Instagram',
+          cta: 'Our services', cta2: 'About Dr. Heibe', ig: 'Find me on Instagram', igB: 'Everyday notes on pet grief, caregiver wellbeing and wellbeing in veterinary work.',
           launch: 'Counselling is now open. You\'re welcome to start with a free 20-minute consultation.',
           p1: 'I\'m a pet owner', p1d: 'Losing a pet, caring for an older or ill pet, or facing a hard decision',
           p2: 'I work in veterinary care', p2d: 'Support for vets, vet nurses and clinic teams'
