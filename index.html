@@ -282,25 +282,48 @@ a{color:#3E5040}a:hover{color:#26332A}
 <span style="font-family: 'Noto Serif TC', serif; font-size: 17px; font-weight: 700; color: #2F3D31;">輔導範疇</span>
 <div style="display: flex; flex-wrap: wrap; gap: 8px;">
 
+<span style="flex-basis: 100%; font-size: 13px; font-weight: 600; color: #7A7266; margin-top: 6px;">寵物哀傷及照顧</span>
+
+
+
 <span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">寵物離世及哀傷</span>
+
+
+<span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">預期性哀傷</span>
+
 
 <span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">臨終及醫療決定</span>
 
+
 <span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">照顧者壓力</span>
 
-<span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">職場壓力與倦怠（包括獸醫業界）</span>
+<span style="flex-basis: 100%; font-size: 13px; font-weight: 600; color: #7A7266; margin-top: 6px;">工作與獸醫業界</span>
+
+
+
+<span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">職場壓力與倦怠</span>
+
 
 <span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">同理疲勞</span>
 
+
+<span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">事業與身份發展</span>
+
+<span style="flex-basis: 100%; font-size: 13px; font-weight: 600; color: #7A7266; margin-top: 6px;">情緒及生活</span>
+
+
+
 <span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">焦慮</span>
 
-<span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">抑鬱</span>
+
+<span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">情緒低落及抑鬱</span>
+
 
 <span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">人際及依附關係</span>
 
+
 <span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">人生轉變適應</span>
 
-<span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">事業與身份發展</span>
 
 <span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">一般心理健康</span>
 
@@ -837,7 +860,8 @@ a{color:#3E5040}a:hover{color:#26332A}
 <span style="font-family: 'Noto Serif TC', serif; font-size: 17px; font-weight: 700; color: #2F3D31;">{{t.about.areaTitle}}</span>
 <div style="display: flex; flex-wrap: wrap; gap: 8px;">
 <sc-for list="{{t.about.areas}}" as="ar" hint-placeholder-count="6">
-<span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">{{ar.v}}</span>
+<sc-if value="{{ar.g}}" hint-placeholder-val="{{false}}"><span style="flex-basis: 100%; font-size: 13px; font-weight: 600; color: #7A7266; margin-top: 6px;">{{ar.g}}</span></sc-if>
+<sc-if value="{{ar.v}}" hint-placeholder-val="{{true}}"><span style="background: #FFFDF8; border: 1px solid #E2D8C6; border-radius: 999px; padding: 4px 12px; font-size: 13px; line-height: 1.6; color: #33402F;">{{ar.v}}</span></sc-if>
 </sc-for>
 </div>
 </div>
