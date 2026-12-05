@@ -21,7 +21,7 @@ window.CONTENT.home = {
           eyebrow: '寵物哀傷輔導 · 獸醫業界心理支援',
           l1: '用獸醫的角度照顧動物，', l2: '用輔導的視角理解人',
           body: '無論你正面對毛孩離世、照顧患病毛孩的疲累，還是在獸醫工作中感到身心疲憊，這裡是一個可以慢慢說、不必急著堅強的空間。',
-          cta: '登記服務', cta2: '認識 Dr. Heibe',
+          cta: '了解服務', cta2: '關於 Heibe', ig: 'Follow IG',
           launch: '輔導服務已開放登記，歡迎先預約 20 分鐘免費諮詢。',
           p1: '我是寵物主人', p1d: '失去毛孩、照顧年老或患病的毛孩、面對艱難的醫療抉擇',
           p2: '我是獸醫同業', p2d: '為獸醫、獸醫護士及診所團隊而設的心理支援'
@@ -145,7 +145,7 @@ window.CONTENT.home = {
           eyebrow: 'PET BEREAVEMENT COUNSELLING · WELLBEING SUPPORT FOR VET TEAMS',
           l1: 'Caring for animals as\u00a0a\u00a0vet,', l2: 'understanding people as\u00a0a\u00a0counsellor',
           body: 'Whether you\'re grieving a pet, worn down by caring for one who is ill, or exhausted by the demands of veterinary work, this is a space to talk at your own pace, with no rush to be strong.',
-          cta: 'Our services', cta2: 'Meet Dr. Heibe',
+          cta: 'Our services', cta2: 'About Heibe', ig: 'Follow IG',
           launch: 'Counselling is now open. You\'re welcome to start with a free 20-minute consultation.',
           p1: 'I\'m a pet owner', p1d: 'Losing a pet, caring for an older or ill pet, or facing a hard decision',
           p2: 'I work in veterinary care', p2d: 'Support for vets, vet nurses and clinic teams'
