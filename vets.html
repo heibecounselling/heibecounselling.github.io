@@ -86,20 +86,42 @@ a{color:#3E5040}a:hover{color:#26332A}
 <p style="margin: 0; color: #4A443D;">獸醫因著工作的性質，常態性地把自己的需求放在病患和工作之後。她相信，每一個人都值得被好好理解和重視；只有真正懂得獸醫這份工作的重量，才知道如何陪你把說不清楚的感受梳理清楚，陪你走過職業裡最難的部分。</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 16px;">
-<div style="background: #EFE7D8; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px;">
-<span style="font-family: 'Noto Serif TC', serif; font-size: 17px; font-weight: 700; color: #2F3D31;">輔導經驗</span>
+<span style="font-size: 14px; letter-spacing: 0.12em; color: #8A4F35; font-weight: 500;">輔導經驗</span>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 16px;">
 
-<div style="display: flex; gap: 10px; align-items: baseline; font-size: 15px; line-height: 1.6; color: #2E2A26;"><span style="color: #8A4F35;">·</span><span>HKU Counselling Unit 實習輔導員</span></div>
+<div style="background: #EFE7D8; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 15px; font-weight: 500; color: #2E2A26; line-height: 1.5;">實習輔導員</span>
 
-<div style="display: flex; gap: 10px; align-items: baseline; font-size: 15px; line-height: 1.6; color: #2E2A26;"><span style="color: #8A4F35;">·</span><span>寵物離世敘事治療小組</span></div>
+<span style="font-size: 13px; color: #5E574F; line-height: 1.5;">HKU Counselling Unit</span>
 
-<div style="display: flex; gap: 10px; align-items: baseline; font-size: 15px; line-height: 1.6; color: #2E2A26;"><span style="color: #8A4F35;">·</span><span>MARS Veterinary Health 實習輔導員</span></div>
+</div>
 
-<div style="display: flex; gap: 10px; align-items: baseline; font-size: 15px; line-height: 1.6; color: #2E2A26;"><span style="color: #8A4F35;">·</span><span>獸醫團隊身心健康講座及工作坊</span></div>
+<div style="background: #EFE7D8; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 15px; font-weight: 500; color: #2E2A26; line-height: 1.5;">寵物離世敘事治療小組策劃及活動帶領人</span>
 
-<div style="display: flex; gap: 10px; align-items: baseline; font-size: 15px; line-height: 1.6; color: #2E2A26;"><span style="color: #8A4F35;">·</span><span>機構社區中心個別輔導</span></div>
+</div>
 
-<div style="display: flex; gap: 10px; align-items: baseline; font-size: 15px; line-height: 1.6; color: #2E2A26;"><span style="color: #8A4F35;">·</span><span>個人情緒輔導服務</span></div>
+<div style="background: #EFE7D8; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 15px; font-weight: 500; color: #2E2A26; line-height: 1.5;">實習輔導員</span>
+
+<span style="font-size: 13px; color: #5E574F; line-height: 1.5;">MARS Veterinary Health</span>
+
+</div>
+
+<div style="background: #EFE7D8; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 15px; font-weight: 500; color: #2E2A26; line-height: 1.5;">獸醫團隊身心健康講座及工作坊</span>
+
+</div>
+
+<div style="background: #EFE7D8; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 15px; font-weight: 500; color: #2E2A26; line-height: 1.5;">機構社區中心個別輔導</span>
+
+</div>
+
+<div style="background: #EFE7D8; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 15px; font-weight: 500; color: #2E2A26; line-height: 1.5;">個人情緒輔導服務</span>
+
+</div>
 
 </div>
 <span style="font-size: 14px; letter-spacing: 0.12em; color: #8A4F35; font-weight: 500;">曾受邀分享主題</span>
@@ -428,10 +450,15 @@ a{color:#3E5040}a:hover{color:#26332A}
 <p style="margin: 0; color: #4A443D;">{{t.about.p3}}</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 16px;">
-<div style="background: #EFE7D8; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px;">
-<span style="font-family: 'Noto Serif TC', serif; font-size: 17px; font-weight: 700; color: #2F3D31;">{{t.about.expTitle}}</span>
+<span style="font-size: 14px; letter-spacing: 0.12em; color: #8A4F35; font-weight: 500;">{{t.about.expTitle}}</span>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 16px;">
 <sc-for list="{{t.about.exp}}" as="x" hint-placeholder-count="6">
-<div style="display: flex; gap: 10px; align-items: baseline; font-size: 15px; line-height: 1.6; color: #2E2A26;"><span style="color: #8A4F35;">·</span><span>{{x.v}}</span></div>
+<div style="background: #EFE7D8; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 15px; font-weight: 500; color: #2E2A26; line-height: 1.5;">{{x.title}}</span>
+<sc-if value="{{x.org}}" hint-placeholder-val="{{false}}">
+<span style="font-size: 13px; color: #5E574F; line-height: 1.5;">{{x.org}}</span>
+</sc-if>
+</div>
 </sc-for>
 </div>
 <span style="font-size: 14px; letter-spacing: 0.12em; color: #8A4F35; font-weight: 500;">{{t.about.talksLabel}}</span>
