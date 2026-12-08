@@ -25,7 +25,8 @@ window.CONTENT.home = {
           cta: '了解服務', cta2: '關於 Dr. Heibe', ig: '在 Instagram 找到我', igB: '分享寵物哀傷、照顧者情緒和獸醫身心健康的日常小提醒。',
           launch: '輔導服務已開放登記，歡迎先預約 20 分鐘免費諮詢。',
           p1: '我是寵物主人', p1d: '失去毛孩、照顧年老或患病的毛孩、面對艱難的醫療抉擇',
-          p2: '我是獸醫同業', p2d: '為獸醫、獸醫護士及診所團隊而設的心理支援'
+          p2: '我是獸醫同業', p2d: '為獸醫、獸醫護士及診所團隊而設的心理支援',
+          p3: '我想找人傾傾', p3d: '焦慮、情緒低落、工作壓力、人際關係或人生轉變'
         },
         about: {
           eyebrow: '關於 DR. HEIBE',
@@ -121,7 +122,6 @@ window.CONTENT.home = {
         faq: { title: '常見問題', more: '還有疑問？', mail: '以電郵直接查詢 →' },
         faqs: [
           { q: '預約流程是怎樣的？', a: '① 預約免費諮詢：按本頁「預約服務」，在預約日曆直接選擇日期和時間。\n② 免費諮詢（20 分鐘，Google Meet）：了解你的需要和目前狀況。如諮詢後發現你的需要超出我能提供的服務範圍，我會盡力協助你轉介至其他合適的服務。\n③ 確認服務：確認輔導安排，並簽署服務同意書。\n④ 付款後取得服務確認書。\n⑤ 預約第一次輔導：每節 50 或 75 分鐘，按你的步伐進行，所有內容保密。' },
-          { q: '我怎樣知道自己是否需要輔導？', a: '輔導不只是在「撐不住」時才需要。如果你發現自己有以下情況，都可以考慮找人談談：\n· 持續感到悲傷、內疚、憤怒或麻木\n· 睡眠、胃口、工作或人際關係受到影響\n· 反覆想著同一件事，例如毛孩離世前的決定或某個工作個案\n· 對工作失去熱情，下班後仍放不下\n· 覺得身邊的人不太明白你的感受\n如果不確定，也歡迎先預約 20 分鐘免費諮詢，我們可以先初步傾談，再一起決定是否適合。' },
           { q: '輔導和看獸醫有甚麼不同？', a: '輔導專注於你的情緒與想法，不涉及診斷或治療建議。我會陪你整理感受與顧慮，讓你更有力量與主診獸醫溝通。' },
           { q: '毛孩離開很久了，還適合尋求輔導嗎？', a: '哀傷沒有時間表。無論是數天還是數年，只要它仍影響你的生活，都值得被聆聽。' },
           { q: '我是獸醫／獸醫護士，同行身份會令我尷尬嗎？', a: '所有輔導內容均嚴格保密（法律規定的例外情況除外），我不會向任何人揭示你正在接受輔導、你的個人身分，以及輔導期間分享的私人內容。除非你願意，否則無需公開你所在診所和同事的真實姓名。在輔導空間內，我們的身分是輔導員（我）和客戶（你），輔導的內容及方式以你的最大利益為優先。正因為我了解這個行業，你不必花時間解釋工作背景，可以更快談到真正困擾你的事。' },
@@ -150,7 +150,8 @@ window.CONTENT.home = {
           cta: 'Our services', cta2: 'About Dr. Heibe', ig: 'Find me on Instagram', igB: 'Everyday notes on pet grief, caregiver wellbeing and wellbeing in veterinary work.',
           launch: 'Counselling is now open. You\'re welcome to start with a free 20-minute consultation.',
           p1: 'I\'m a pet owner', p1d: 'Losing a pet, caring for an older or ill pet, or facing a hard decision',
-          p2: 'I work in veterinary care', p2d: 'Support for vets, vet nurses and clinic teams'
+          p2: 'I work in veterinary care', p2d: 'Support for vets, vet nurses and clinic teams',
+          p3: 'I\'d like someone to talk to', p3d: 'Anxiety, low mood, work stress, relationships or life changes'
         },
         about: {
           eyebrow: 'ABOUT DR. HEIBE',
@@ -246,7 +247,6 @@ window.CONTENT.home = {
         faq: { title: 'Frequently asked questions', more: 'Still have questions?', mail: 'Email me directly →' },
         faqs: [
           { q: 'How does booking work?', a: '① Book a free consultation: tap “Book a session” on this page and pick a date and time in the booking calendar.\n② Free consultation (20 minutes, Google Meet): we talk about your needs and current situation. If it turns out your needs are beyond what I can offer, I\'ll do my best to help you find other suitable services.\n③ Confirm the service: we agree on the arrangements and you sign the service consent form.\n④ Pay and receive your service confirmation.\n⑤ Book your first session: 50 or 75 minutes, at your own pace, in complete confidence.' },
-          { q: 'How do I know if I need counselling?', a: 'Counselling isn\'t only for when you can no longer cope. It may be worth talking to someone if you notice:\n· Ongoing sadness, guilt, anger or numbness\n· Changes in your sleep, appetite, work or relationships\n· Going over the same thing again and again, such as a decision before your pet died or a case at work\n· Losing your passion for work, or being unable to switch off after a shift\n· Feeling that the people around you don\'t quite understand\nNot sure? You\'re welcome to book a free 20-minute consultation first. We can have a short chat and decide together whether counselling is right for you.' },
           { q: 'How is counselling different from seeing a vet?', a: 'Counselling focuses on your feelings and thoughts; it doesn\'t involve diagnosis or treatment advice. I can help you sort through what you\'re feeling, so you can talk with your vet more clearly.' },
           { q: 'My pet passed away a long time ago. Is counselling still for me?', a: 'Grief has no timetable. Whether it has been days or years, if it still affects your life, it deserves to be heard.' },
           { q: 'I\'m a vet or vet nurse. Will it feel awkward to see someone from the same field?', a: 'Everything is strictly confidential (apart from legally required exceptions). I will never tell anyone that you are in counselling, who you are, or anything personal you share in our sessions. Unless you choose to, you never need to name your clinic or colleagues. In our sessions, I am your counsellor and you are my client, and everything we do is guided by your best interests. Because I know the industry, you won\'t need to explain how it works, so we can get to what\'s really troubling you sooner.' },
